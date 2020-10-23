@@ -1,6 +1,26 @@
 module.exports = {
   title: 'tungbt94 blog',
   description: 'Everything I want to share',
+  head: [
+    ['link', { rel: 'icon', href: '/public/avatar.jpg' }],
+    ['link', { rel: 'manifest', href: '/public/manifest.json' }],
+    ['meta', { name: 'theme-color', content: '#3eaf7c' }],
+    ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
+    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black' }],
+    ['link', { rel: 'apple-touch-icon', href: '/public/avatar.jpg' }],
+    ['link', { rel: 'mask-icon', href: '/public/avatar.jpg', color: '#3eaf7c' }],
+    ['meta', { name: 'msapplication-TileImage', content: '/public/avatar.jpg' }],
+    ['meta', { name: 'msapplication-TileColor', content: '#000000' }]
+  ],
+  plugins: [
+    [
+      '@vuepress/pwa',
+      {
+        serviceWorker: true,
+        updatePopup: true
+      }
+    ]
+  ],
   themeConfig: {
     nav: [
       { text: 'Trang chủ', link: '/' },
