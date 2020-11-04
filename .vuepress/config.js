@@ -39,7 +39,6 @@ module.exports = {
         collapsable: true,
         children: [
           '/post/optimize-image-in-reply-block',
-          '/post/clear-cache-midasprotocol',
           '/post/type-in-js',
           '/post/optimize-image-2',
           '/post/optimize-image-3',
@@ -47,7 +46,7 @@ module.exports = {
           '/post/sync-value-vue-component',
           '/post/lazy-load-component-vue',
           '/post/how-to-keep-reading',
-          '/post/vsf-custom-theme.md',
+          '/post/vsf-custom-theme',
         ]
       },
       {
