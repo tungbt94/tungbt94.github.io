@@ -10,7 +10,8 @@ module.exports = {
     ['link', { rel: 'apple-touch-icon', href: './avatar.jpg' }],
     ['link', { rel: 'mask-icon', href: './avatar.jpg', color: '#3eaf7c' }],
     ['meta', { name: 'msapplication-TileImage', content: './avatar.jpg' }],
-    ['meta', { name: 'msapplication-TileColor', content: '#000000' }]
+    ['meta', { name: 'msapplication-TileColor', content: '#000000' }],
+    ['script', { src: 'https://unpkg.com/thesemetrics@latest', async: ''}],
   ],
   plugins: [
     [
