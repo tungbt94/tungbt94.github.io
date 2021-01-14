@@ -61,7 +61,8 @@ module.exports = {
           '/til/check-valid-date',
           '/til/working-with-non-default-ssh-key-pair-paths',
           '/til/nuxt-router-error',
-          '/til/count-all-the-times-things-appear-in-a-list.md',
+          '/til/count-all-the-times-things-appear-in-a-list',
+          '/til/tmux-trick'
         ]
       },
       {
