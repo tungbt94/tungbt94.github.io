@@ -21,7 +21,7 @@ Tất nhiên là một trang 404 mang phong cách riêng của trang online trư
 - Sau khi vào và đang xem sản phẩm và bấm "Mua ngay", lúc này lại mất mạng lần nữa. Chúng ta sẽ lại quay về với 404 Not found quen thuộc hay một thông báo nhỏ nhỏ như "Bạn đang mất kết nối, chúng tôi sẽ thêm sản phẩm vào giỏ hàng ngay sau khi có mạng"? Sau khi có mạng trở lại, chúng ta sẽ phải load lại trang sản phẩm, và mong
 chờ mọi thứ load thật nhanh để kịp đặt hàng hay là bạn được chuyển sang giỏ hàng với sản phẩm lúc nãy đã nằm sẵn trong đó? Câu trả lời của chúng ta quá rõ rồi đúng không?
 
-Việc cung cấp trải nghiệm khi offline không những làm cho trải nghiệm của khách hàng được xuyên suốt hơn mà còn làm trang web của bạn đáng tin tưởng hơn, mọi thứ diễn ra nhanh hơn ngay cả khi người dùng đang offline. Nhờ đó giữ khách hàng ở trang của bạn lâu hơn, tỉ lệ quay lại cũng cao hơn. Vậy làm thể nào để mang trải nghiệm offline lên trang web của bạn?
+Việc cung cấp trải nghiệm khi offline không những làm cho trải nghiệm của khách hàng được xuyên suốt hơn mà còn làm trang web của bạn đáng tin tưởng hơn, mọi thứ diễn ra nhanh hơn ngay cả khi người dùng đang offline. Nhờ đó giữ khách hàng ở trang của bạn lâu hơn, tỉ lệ quay lại cũng cao hơn. Việc sử dụng được trang web khi offline còn hỗ trợ chúng ta rất nhiều. Thử tượng tượng người dùng là những người ở các nước có internet chưa phát triển, hay những hướng dẫn viên du lịch thường xuyên phải đi đến các vùng sóng điện thoại còn chưa ổn định,... sử dụng được trang web kể cả khi offline đem lại một lợi ích rất lớn. Vậy làm thể nào để mang trải nghiệm offline lên trang web của bạn?
 
 ## Cách giải quyết
 ### Nếu là lập trình viên
