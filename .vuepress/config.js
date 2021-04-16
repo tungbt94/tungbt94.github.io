@@ -48,6 +48,7 @@ module.exports = {
           '/post/lazy-load-component-vue',
           '/post/how-to-keep-reading',
           '/post/vsf-custom-theme',
+          '/post/benefit-of-offline'
         ]
       },
       {
@@ -62,7 +63,9 @@ module.exports = {
           '/til/working-with-non-default-ssh-key-pair-paths',
           '/til/nuxt-router-error',
           '/til/count-all-the-times-things-appear-in-a-list',
-          '/til/tmux-trick'
+          '/til/tmux-trick',
+          '/til/alias',
+          '/til/switch-env'
         ]
       },
       {
