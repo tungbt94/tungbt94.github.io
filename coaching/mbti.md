@@ -1,0 +1,3 @@
+# MBTI test
+
+<mbti/>
