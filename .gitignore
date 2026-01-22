@@ -1,2 +1,12 @@
+# VuePress (legacy)
 .vuepress/dist/**/*
+
+# Astro
+dist/
+.astro/
+
+# Dependencies
 node_modules
+
+# OS
+.DS_Store

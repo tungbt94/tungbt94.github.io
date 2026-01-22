@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = await getCollection('post');
+---
+
+<BaseLayout title="Posts - tungbt94 blog" description="Tất cả các bài viết">
+  <div class="prose prose-lg max-w-none">
+    <h1 class="text-3xl font-bold text-gray-800 mb-8">Các bài viết</h1>
+
+    <ul class="space-y-4">
+      {posts.map((post) => (
+        <li>
+          <a href={`/post/${post.slug}/`} class="text-primary hover:underline text-lg">
+            {post.data.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

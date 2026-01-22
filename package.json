@@ -1,10 +1,22 @@
 {
-  "devDependencies": {
-    "@vuepress/plugin-google-analytics": "^1.7.1",
-    "@vuepress/plugin-pwa": "^1.7.1"
+  "name": "tungbt94-blog",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
   },
   "dependencies": {
-    "chart.js": "^4.4.3",
-    "vue-chartjs": "^5.3.1"
+    "@astrojs/tailwind": "^6.0.2",
+    "@astrojs/vue": "^5.1.4",
+    "astro": "^5.16.12",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.15",
+    "tailwindcss": "^3.4.17"
   }
 }

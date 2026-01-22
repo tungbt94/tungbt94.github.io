@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+import PostLayout from '../../layouts/PostLayout.astro';
+
+export async function getStaticPaths() {
+  const tils = await getCollection('til');
+  return tils.map((til) => ({
+    params: { slug: til.slug },
+    props: { til },
+  }));
+}
+
+const { til } = Astro.props;
+const { Content } = await til.render();
+---
+
+<PostLayout title={til.data.title} description={til.data.description}>
+  <h1>{til.data.title}</h1>
+  <Content />
+</PostLayout>

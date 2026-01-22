@@ -1,0 +1,125 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title = 'tungbt94 blog', description = 'Everything I want to share' } = Astro.props;
+
+// Sidebar data
+const sidebarSections = [
+  {
+    title: 'Các bài viết',
+    collapsable: true,
+    items: [
+      { title: 'Tối ưu ảnh cho website ReplyBlock', href: '/post/optimize-image-in-reply-block/' },
+      { title: 'Một số note về type trong js', href: '/post/type-in-js/' },
+      { title: 'Tối ưu ảnh phần 2: Webp', href: '/post/optimize-image-2/' },
+      { title: 'Tối ưu ảnh phần 3: Tool', href: '/post/optimize-image-3/' },
+      { title: 'Lazy loading image trong vue với lozad', href: '/post/lazy-img-in-vue-with-lozad/' },
+      { title: 'Vue tip: sync data with child component', href: '/post/sync-value-vue-component/' },
+      { title: 'Lazy loading vue component', href: '/post/lazy-load-component-vue/' },
+      { title: 'Làm thế nào để giữ thói quen đọc?', href: '/post/how-to-keep-reading/' },
+      { title: 'Custom Vue Storefront theme', href: '/post/vsf-custom-theme/' },
+      { title: 'Lợi ích của offline', href: '/post/benefit-of-offline/' },
+    ]
+  },
+  {
+    title: 'TIL',
+    collapsable: true,
+    items: [
+      { title: 'Remove duplicate array js', href: '/til/remove-duplicate-array-js/' },
+      { title: 'Import file to Colab', href: '/til/import-file-to-colab/' },
+      { title: 'Array as function argument', href: '/til/array-as-function-argument/' },
+      { title: 'Web dev', href: '/til/web-dev/' },
+      { title: 'Check valid date', href: '/til/check-valid-date/' },
+      { title: 'Working with non-default SSH key pair paths', href: '/til/working-with-non-default-ssh-key-pair-paths/' },
+      { title: 'Nuxt router error', href: '/til/nuxt-router-error/' },
+      { title: 'Count all the times things appear in a list', href: '/til/count-all-the-times-things-appear-in-a-list/' },
+      { title: 'Tmux trick', href: '/til/tmux-trick/' },
+      { title: 'Alias', href: '/til/alias/' },
+      { title: 'Switch env', href: '/til/switch-env/' },
+    ]
+  },
+  {
+    title: 'Về tôi',
+    collapsable: false,
+    items: [
+      { title: 'About me', href: '/about/' },
+      { title: 'Chuyện hackathon', href: '/about/chuyen-hackathon/' },
+    ]
+  }
+];
+---
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3eaf7c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="msapplication-TileColor" content="#000000">
+  <meta name="description" content={description}>
+  <link rel="icon" href="/avatar.jpg">
+  <link rel="apple-touch-icon" href="/avatar.jpg">
+  <link rel="mask-icon" href="/avatar.jpg" color="#3eaf7c">
+  <link rel="manifest" href="/manifest.json">
+  <title>{title}</title>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FXT0PFD20N"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FXT0PFD20N');
+  </script>
+</head>
+<body class="min-h-screen bg-white">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="/" class="text-xl font-semibold text-primary hover:opacity-80 transition">
+        tungbt94 blog
+      </a>
+      <div class="flex gap-6">
+        <a href="/" class="text-gray-600 hover:text-primary transition">Trang chủ</a>
+        <a href="/post/" class="text-gray-600 hover:text-primary transition">Các bài viết</a>
+        <a href="/about/" class="text-gray-600 hover:text-primary transition">Về tôi</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="max-w-6xl mx-auto flex">
+    <!-- Sidebar -->
+    <aside class="w-64 flex-shrink-0 border-r border-gray-200 p-4 hidden md:block sticky top-16 h-[calc(100vh-4rem)] overflow-y-auto">
+      {sidebarSections.map((section) => (
+        <details class="mb-4" open={!section.collapsable}>
+          <summary class="cursor-pointer font-semibold text-gray-700 hover:text-primary py-2">
+            {section.title}
+          </summary>
+          <ul class="mt-2 space-y-1 pl-2">
+            {section.items.map((item) => (
+              <li>
+                <a
+                  href={item.href}
+                  class="block text-sm text-gray-600 hover:text-primary py-1 transition"
+                >
+                  {item.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </aside>
+
+    <!-- Main content -->
+    <main class="flex-1 min-w-0 p-6">
+      <slot />
+    </main>
+  </div>
+</body>
+</html>

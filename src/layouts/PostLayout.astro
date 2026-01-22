@@ -1,0 +1,59 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<BaseLayout title={title} description={description}>
+  <article class="prose prose-lg max-w-none prose-headings:text-gray-800 prose-a:text-primary prose-code:text-pink-600 prose-code:bg-gray-100 prose-code:px-1 prose-code:py-0.5 prose-code:rounded prose-pre:bg-gray-900">
+    <slot />
+  </article>
+</BaseLayout>
+
+<style is:global>
+  /* Custom container styles for tip/warning/danger */
+  .custom-block {
+    padding: 1rem;
+    border-left: 4px solid;
+    margin: 1rem 0;
+    border-radius: 0 0.5rem 0.5rem 0;
+  }
+
+  .custom-block.tip {
+    background-color: #f0fff4;
+    border-color: #3eaf7c;
+  }
+
+  .custom-block.tip .custom-block-title {
+    color: #3eaf7c;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .custom-block.warning {
+    background-color: #fffbeb;
+    border-color: #f59e0b;
+  }
+
+  .custom-block.warning .custom-block-title {
+    color: #f59e0b;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .custom-block.danger {
+    background-color: #fef2f2;
+    border-color: #ef4444;
+  }
+
+  .custom-block.danger .custom-block-title {
+    color: #ef4444;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+</style>
